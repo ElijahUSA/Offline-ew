@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer museum gallery frame within 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD4A853"
+        android:strokeWidth="3.5"
+        android:pathData="M28,26 L80,26 L80,82 L28,82 Z" />
+    <!-- Inner archival passe-partout accent lines -->
+    <path
+        android:fillColor="#FFF5F2EB"
+        android:pathData="M34,34 L41,34 L46.5,61 L52,41 L56,41 L61.5,61 L67,34 L74,34 L65.5,73 L59,73 L54,53 L49,73 L42.5,73 Z" />
+    <!-- Small archival brass catalogue stamp bar beneath monogram -->
+    <path
+        android:fillColor="#FFD4A853"
+        android:pathData="M43,76.5 L65,76.5 L65,79 L43,79 Z" />
+</vector>

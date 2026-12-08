@@ -1,0 +1,6 @@
+{
+  "name": "Weiss Catalogue",
+  "description": "Offline estate inventory and catalogue entry app for Ejay Weiss artworks with bundled offline photos, JSON sync export/import, printable worksheets, and a Gemini curatorial assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
